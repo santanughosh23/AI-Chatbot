@@ -2,7 +2,14 @@ AI Chatbot with Long-Term Memory
 
 A Python-based AI chatbot powered by Ollama and SQLite.
 
+Features
 
+- AI-powered conversations
+- Long-term memory storage
+- SQLite database integration
+- Automatic memory detection
+- Conversation history
+- NO need API key required
 
 Technologies Used
 
