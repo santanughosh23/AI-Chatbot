@@ -9,6 +9,7 @@ Features
 - SQLite database integration
 - Automatic memory detection
 - Conversation history
+- NO need API key required
 
 Technologies Used
 
